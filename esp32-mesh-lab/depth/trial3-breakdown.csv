@@ -1,0 +1,6 @@
+forward_hops,return_hops,status,count,percent_of_all,median_ms,p95_ms
+2,3,OK,129,45.58,197.592,256.738
+,,TIMEOUT,80,28.27,,
+3,3,OK,58,20.49,216.579,276.951
+2,2,OK,13,4.59,177.387,204.319
+3,2,OK,3,1.06,184.182,213.271

@@ -1,0 +1,4 @@
+target_hops,probes,replies,timeouts,trial_timeout_pct,matching_replies,matching_median_ms,matching_p95_ms
+1,401,377,24,5.985,377,51.395,114.59
+2,302,244,58,19.205,239,153.787,206.282
+3,283,203,80,28.269,58,216.579,276.951

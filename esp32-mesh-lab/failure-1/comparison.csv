@@ -1,0 +1,4 @@
+phase,first_id,last_id,probes,replies,timeouts,success_pct,timeout_pct,median_ms,p95_ms,longest_timeout_streak
+Before unplugging,2694,2748,55,34,21,61.82,38.18,152.841,256.899,4
+B unplugged,2750,2830,81,15,66,18.52,81.48,143.065,213.756,24
+After reconnecting,2986,3115,130,83,47,63.85,36.15,152.809,228.627,3

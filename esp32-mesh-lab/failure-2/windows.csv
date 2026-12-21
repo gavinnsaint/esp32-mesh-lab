@@ -1,0 +1,4 @@
+window,first_probe,last_probe,probes,replies,logged_timeouts,reply_pct,median_ms,p95_ms
+Before discovery,3331,3381,51,1,50,1.96,152.744,152.744
+Setup,3382,3404,23,13,10,56.52,205.531,270.022
+After setup,3405,3498,94,86,8,91.49,127.515,209.06

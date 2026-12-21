@@ -1,0 +1,8 @@
+{
+  "byline": "Gavin Santos   /   Solo extra-credit report",
+  "relay_note": "B and C used −6 dBm (ESP_PWR_LVL_N6) in the final runs. These are controller settings. The experiment did not measure radiated power directly.",
+  "title": "Constrained Mesh Networking Lab: Multi-Hop Latency and Recovery",
+  "institution": "Loyola Marymount University",
+  "course": "Electronics",
+  "instructor": "Dr. Asghari"
+}

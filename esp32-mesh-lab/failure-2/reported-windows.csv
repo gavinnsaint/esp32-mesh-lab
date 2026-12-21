@@ -1,0 +1,6 @@
+window,first_probe,last_probe,probes,replies,logged_timeouts,reply_pct,median_ms,p95_ms
+Before unplug marker,3331,3380,50,1,49,2.0,152.744,152.744
+Unplug marker,3381,3381,1,0,1,0.0,,
+Between markers (power uncertain),3382,3390,9,1,8,11.11,171.599,171.599
+Power restored by this probe,3391,3391,1,0,1,0.0,,
+After reported return marker,3392,3498,107,98,9,91.59,128.194,221.873

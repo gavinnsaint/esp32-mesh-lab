@@ -1,0 +1,13 @@
+Simulation only. No simulated probes enter the measured data.
+240 probes over 239 s, overall loss 8.8%
+
+hops   n   loss%   median_ms   p95_ms
+   2  135   14.8       47.69    54.41
+   3  105    1.0       66.18    72.86
+
+latency model: 18.45 ms/hop + 10.77 ms fixed (resid RMS 4.07 ms)
+
+longest outage: 120.0-134.0 s (14.0 s of dropped probes)
+first success after outage at 135.0 s (gap from last good probe before outage)
+post-heal median latency: 66.22 ms (compare with pre-failure to see the longer route)
+(induced failure marker at 120.0 s)
